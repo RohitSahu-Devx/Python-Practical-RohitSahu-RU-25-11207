@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2026-11-01,North,Electronics,Mouse,3.0,500.0,1500.0
+1002,2026-11-02,South,Books,Python Guide,2.0,450.0,900.0
+1003,2026-11-03,East,Clothing,T-Shirt,5.0,300.0,1500.0
+1004,2026-11-04,West,Electronics,Keyboard,2.0,1200.0,2400.0
+1005,2026-11-05,North,Books,AI Basics,4.0,600.0,2400.0
+1006,2026-11-06,South,Clothing,Jacket,1.0,1800.0,1800.0
+1007,2026-11-07,East,Electronics,Headphones,2.0,1500.0,3000.0
+1008,2026-11-08,West,Books,Data Science,3.0,700.0,2100.0
+1009,2026-11-09,North,Clothing,Jeans,2.0,900.0,1800.0
+1010,2026-11-10,South,Electronics,Webcam,1.0,2200.0,2200.0
+1011,2026-11-11,East,Books,Python Guide,2.0,450.0,900.0
+1012,2026-11-12,West,Clothing,Shoes,2.0,1400.0,2800.0
+1013,2026-11-13,North,Electronics,Mouse,2.0,500.0,1000.0
+1014,2026-11-14,South,Books,AI Basics,3.0,650.0,1950.0
+1015,2026-11-15,East,Clothing,T-Shirt,4.0,300.0,1200.0
